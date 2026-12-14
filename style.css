@@ -166,3 +166,13 @@ footer{background:var(--navy);color:#9fb0c6;text-align:center;padding:24px;font-
   .reveal,.name .ch{opacity:1;transform:none}
 }
 @media print{.nav,.progress,.blob{display:none}.reveal{opacity:1;transform:none}}
+/* ANOVA project image */
+.anova-img {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    height: 220px;
+    object-fit: contain;
+    margin: auto;
+    border-radius: 12px;
+}
