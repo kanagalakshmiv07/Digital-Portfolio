@@ -176,3 +176,13 @@ footer{background:var(--navy);color:#9fb0c6;text-align:center;padding:24px;font-
     margin: auto;
     border-radius: 12px;
 }
+/* Digital Portfolio project image */
+.digital-img {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    height: 220px;
+    object-fit: contain;
+    margin: auto;
+    border-radius: 12px;
+}
