@@ -207,3 +207,40 @@ footer{background:var(--navy);color:#9fb0c6;text-align:center;padding:24px;font-
         grid-template-columns: 1fr;
     }
 }
+/* Digital Portfolio – same layout as Sales Dashboard */
+.digital-portfolio {
+    display: grid !important;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 48px;
+    width: min(100% - 48px, 1100px);
+    margin: 72px auto;
+}
+
+.digital-portfolio .vis {
+    grid-column: 1;
+    grid-row: 1;
+    width: 100%;
+    min-width: 0;
+}
+
+.digital-portfolio .info {
+    grid-column: 2;
+    grid-row: 1;
+    width: 100%;
+    min-width: 0;
+    padding: 0;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .digital-portfolio {
+        grid-template-columns: 1fr;
+    }
+
+    .digital-portfolio .vis,
+    .digital-portfolio .info {
+        grid-column: 1;
+        grid-row: auto;
+    }
+}
